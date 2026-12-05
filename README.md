@@ -27,6 +27,11 @@ When all stages correlate for a single user, the engine triggers an Enterprise-L
 How Event Correlation Works
 ![How Event Correlation Works](How%20the%20event%20correlation%20works.png)
 
+
+- LIVE DASHBOARD
+- <img width="1452" height="672" alt="Threat Monitor" src="https://github.com/user-attachments/assets/51216ea4-0d47-4b5c-84cc-44dc9c3a1a38" />
+
+
 🏗️ Architecture & Credits
 - Core Detection & Time-Window Correlation Engine: Designed and implemented from scratch in Python using stateful dictionaries, unique entity sets, and sliding 30-minute timestamp deltas.
 - SOC Visualization Dashboard & Streaming UI: Prototyped with AI assistance (Claude) to visualize live telemetry (Events/sec, WATCH / SUSPICIOUS / THREAT risk states, and real-time event filtering).
