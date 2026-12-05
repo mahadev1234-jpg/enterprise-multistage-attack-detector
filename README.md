@@ -24,8 +24,8 @@ The core correlation engine evaluates per-entity telemetry across five behaviora
 
 When all stages correlate for a single user, the engine triggers an Enterprise-Level Threat Alert.
 
-How Event Correlation Works
-![How Event Correlation Works](How%20the%20event%20correlation%20works.png)
+- How Event Correlation Works
+- ![How Event Correlation Works](How%20the%20event%20correlation%20works.png)
 
 
 - LIVE DASHBOARD
